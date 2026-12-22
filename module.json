@@ -1,0 +1,24 @@
+{
+  "id": "fa-local",
+  "title": "FA Local · Мастерская карт",
+  "description": "Мастерская ведущего с выбором папок на компьютере, поиском и созданием тайлов, токенов, дорог, текстур и зданий.",
+  "version": "0.3.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13",
+    "maximum": "13"
+  },
+  "esmodules": [
+    "main.mjs"
+  ],
+  "styles": [
+    "local.css"
+  ],
+  "authors": [
+    {
+      "name": "FA Local"
+    }
+  ],
+  "manifest": "https://raw.githubusercontent.com/Skeleton-archer/fa-local/main/module.json",
+  "download": "https://raw.githubusercontent.com/Skeleton-archer/fa-local/main/fa-local.zip"
+}
